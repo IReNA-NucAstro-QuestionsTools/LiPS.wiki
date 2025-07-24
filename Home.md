@@ -19,9 +19,11 @@ $`N_A<\sigma v>_r = 1.540\times10^{11}(\mu T_9)^{-\frac{3}{2}}\omega\gamma_r e^{
 $`\omega\gamma_r=\frac{2J_r+1}{(2J_1+1)(2J_2+1)}\frac{\Gamma_a\Gamma_b}{\Gamma_{tot}}`$
 
 # **Method**
-To ensure that we were running FRESCO correctly, we found a paper that studied the <sup>7</sup>Li(d,p)<sup>8</sup>Li reaction (DOI 10.1140/epja/i2017-12361-y) both experimentally and with FRESCO calculations. We used the Koning-Delaroche (K-D) potential parameters given in this paper and were able to replicate the angular distributions for both elastic scattering (<sup>7</sup>Li(d,d)<sup>7</sup>Li) and for the <sup>7</sup>Li(d,p)<sup>8</sup>Li reaction to the ground state. This is shown below:
+To ensure that we were running FRESCO correctly, we found a paper that studied the <sup>7</sup>Li(d,p)<sup>8</sup>Li reaction (DOI 10.1140/epja/i2017-12361-y) both experimentally and with FRESCO calculations. We used the Koning-Delaroche (K-D) potential parameters given in this paper and were able to replicate the angular distributions for both elastic scattering (<sup>7</sup>Li(d,d)<sup>7</sup>Li) and for the <sup>7</sup>Li(d,p)<sup>8</sup>Li reaction to the ground state. These are shown below: 
+![](https://github.com/IReNA-NucAstro-QuestionsTools/LiPS/blob/f73d307a950e0230c8f7d425af5ee22d3640640b/7Li_elastic_paper.png)
 
 
 
+Once we successfully replicated the angular distributions produced by FRESCO for <sup>7</sup>Li(d,p)<sup>8</sup>Li, we were able to move on to our reaction of interest, the <sup>7</sup>Be(d,p)<sup>8</sup>Be. 
   
 
