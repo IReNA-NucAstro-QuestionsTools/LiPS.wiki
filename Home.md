@@ -32,7 +32,7 @@ Once we successfully replicated the angular distributions produced by FRESCO for
 ![](https://github.com/IReNA-NucAstro-QuestionsTools/LiPS/blob/b6545e799ed85f1aa93ac2d9cef70f5e27d4f0e2/8Be_comp.png)
 
 # **Conclusion**
-
+In summary, we have performed FRESCO calculations for the <sup>7</sup>Be(d,p)<sup>8</sup>Be reaction to the astrophysical significant 16.626 MeV state. By varying the choice of potentials, we have calculated cross sections which match the experimental data better than the calculations done in [1]. Using our calculated angular distributions, the spectroscopic factors can now be extracted and the partial widths calculated, and these can then be used to better constrain the <sup>7</sup>Be(d,p)<sup>8</sup>Be reaction rate, potentially providing more relevant information concerning the lithium problem.  
 
 # **References**
 1. https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.128.252701
