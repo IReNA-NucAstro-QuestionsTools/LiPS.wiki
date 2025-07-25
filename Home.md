@@ -31,6 +31,8 @@ To ensure that we were running FRESCO correctly, we found a paper that studied t
 Once we successfully replicated the angular distributions produced by FRESCO for <sup>7</sup>Li(d,p)<sup>8</sup>Li, we were able to move on to our reaction of interest, <sup>7</sup>Be(d,p)<sup>8</sup>Be. Using the potential parameters given in [1], we were able to replicate the elastic scattering angular distributions and the angular distributions for the 16.626 MeV state in <sup>7</sup>Li(d,p)<sup>8</sup>Be. 
 ![](https://github.com/IReNA-NucAstro-QuestionsTools/LiPS/blob/b6545e799ed85f1aa93ac2d9cef70f5e27d4f0e2/8Be_comp.png)
 
+# **Conclusion**
+
 
 # **References**
 1. https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.128.252701
